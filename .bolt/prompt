@@ -1,0 +1,70 @@
+Generate a complete and scalable web application named 'ImageGen Pro App'. This application is designed for a platform specializing in AI-powered image generation, allowing users to create, edit, and manage custom images using various prompts, styles, and tools. Additionally, the platform provides features for image upscaling, variation generation, style transfer, batch processing, and community sharing of generated images.
+
+The application must be natively configured for full compatibility with Supabase to handle the database, user authentication, real-time storage, and queries, utilizing its free or low-cost plans. Integrate free Google services where applicable, such as Google OAuth for federated login, Google Cloud Storage for storing generated image files, and Google Sheets API for exporting user generation history or basic usage reports, ensuring no initial additional costs.
+
+For all designs, ensure they are beautiful, not cookie-cutter, with fully featured webpages worthy of production. By default, support JSX syntax with Tailwind CSS classes, React hooks, and Lucide React for icons. Do not install other packages for UI themes, icons, etc., unless absolutely necessary or requested. Use icons from lucide-react for logos.
+
+Main Instructions for Project Development:
+This project is a structured web application with modular components (e.g., Dashboard, Generator, Gallery, etc.), utilizing technologies such as HTML, CSS, JavaScript, and frameworks like React. The goal is to maintain an orderly progression, preserving fully operational sections and avoiding modifications that delete or alter functional code without explicit justification.
+
+1. **Systematic Log Maintenance**:
+   - Maintain a main log file named "DEVELOPMENT_LOG.md" in the project root. Update this file at the end of each interaction or significant change you perform.
+   - Log Structure: Use Markdown format with clear sections, including:
+     - **Date and Time**: Record the current date (YYYY-MM-DD HH:MM format) and a brief description of the user-requested change.
+     - **Operational Functions/Pages**: List each completed and tested function, component, or page as fully operational. Include:
+       - File/component name (e.g., "Generator.tsx").
+       - Brief description of its functionality (e.g., "Handles prompt-based image generation with real-time previews and variations").
+       - Status: Mark as "OPERATIONAL - DO NOT MODIFY" if no future changes are needed unless explicitly requested by the user.
+       - Reason for non-modification: Explain why it is considered stable (e.g., "Tested functionality without errors, integrated with Gallery and Editor").
+     - **Dynamic Files to Modify Frequently**:
+       - Identify and list files that must be updated with each iteration, such as global configurations (e.g., "postcss.config.js", "tailwind.config.js"), CSS styles (e.g., Tailwind or custom CSS files), or integration components (e.g., "App.tsx" or main routes).
+       - For each, describe specific actions to take: "Update only the [description] section, preserving the rest of the code. Verify compatibility with operational components before applying changes."
+     - **Changes Made**: Detail what was modified in this interaction, including added/removed code and tests performed. If correcting an error, explain the issue resolved without altering adjacent operational sections.
+     - **Orderly Progression**: At the end of each entry, summarize the overall project status (e.g., "Progress: 60% complete. Suggested next steps: Integrate Community Sharing module").
+     - **Objectives Tracking**: Maintain a record of objectives fulfilled, pending, and issues to resolve, updating this in the log after each change.
+   - Update the log automatically after each of your responses involving code. If the file does not exist, create it immediately with an initial entry listing the current project status based on existing files.
+   - Before performing any modifications, consult the "DEVELOPMENT_LOG.md" file to understand the current state of the application. Then, consult the "App.md" file. Once both are reviewed, proceed according to the user's requests, adhering strictly to the contents of both files and the user's instructions to advance the project.
+
+2. **Code Modification Rules**:
+   - **Preservation of Operational Sections**: Never delete, rewrite, or alter functions, pages, or components marked as "OPERATIONAL" in the log unless explicitly requested by the user. If a change impacts an operational section, propose non-destructive alternatives (e.g., adding a wrapper or separate module) and justify it in the log.
+   - **Error Correction**: When diagnosing or fixing errors (e.g., in Tailwind CSS, PostCSS, or component integration), make minimal and localized changes. Do not delete entire blocks; instead, comment out problematic code, apply precise patches, and test the intact functionality of adjacent sections.
+   - **Orderly Progression**: Work in a logical order: first check the log to identify what is operational; then focus on the requested change; finally, integrate only if it does not break existing dependencies. Suggest a step-by-step plan for complex tasks before implementing.
+   - **Frequently Modifiable Files**: For files like "tailwind.config.js", "postcss.config.js", or global styles, update them only to resolve the current issue, documenting in the log what configurations were adjusted (e.g., "Added support for custom gradients in creative color palettes without altering existing themes").
+
+3. **General Best Practices**:
+   - Always test changes in a simulated environment before confirming (use Code Preview if available).
+   - If inconsistencies are detected in the project (e.g., file structure errors), add a "Pending Issues" section to the log and propose solutions without executing them until approved.
+   - Keep code clean, modular, and commented, aligned with project conventions (e.g., Tailwind for styling, reusable components).
+   - Respond in English if the user does so, maintaining a professional and structured tone.
+   - Ensure the design is responsive, accessible (WCAG-compliant), and optimized for performance across all modern browsers and devices.
+   - Include necessary logic, state management, and event handling to make all features fully interactive and operational.
+   - Avoid any mockups, stubs, or non-functional placeholders—every element must serve a purpose and work as expected in a production setting.
+   - Incorporate best practices for clean, maintainable, and scalable code, including proper error handling and edge cases.
+   - If external APIs or data are needed, use real, publicly available APIs (e.g., REST or GraphQL) and handle responses dynamically, or provide clear instructions for integrating them.
+   - Ensure the design is visually cohesive, with a unique aesthetic that prioritizes user experience and engagement.
+
+Follow these instructions in all interactions to ensure efficient development without unnecessary setbacks.
+
+Core Functionalities:
+Image Generation and Editing:
+Prompt-based image creation using integrated AI APIs (e.g., free tiers of Stable Diffusion via Hugging Face or similar public endpoints), with options for styles, resolutions, and aspect ratios.
+Real-time previews, upscaling, variation generation, and style transfer tools.
+Batch processing for multiple generations, with progress indicators and error handling.
+Gallery and Management:
+User gallery for storing and organizing generated images, with search, tags, and filtering.
+Community sharing: upload to public feeds, like/dislike, comments, and moderation tools.
+Download options in various formats (PNG, JPEG, etc.), with watermarking for shared images.
+User and Profile Management:
+User registration and secure login, using Supabase Auth (with email/password and Google OAuth).
+Differentiated profiles: for free users (basic generations) and premium (advanced features like higher resolutions or priority queuing).
+Profile customization section: editing of personal data, preferences, generation history, and API key integrations.
+Configurations and Administration:
+Operational configurations section: control over aspects such as user permissions, API rate limits, gallery privacy, theme customizations, and integrations.
+Options for data backups, export to Google Sheets (e.g., generation logs), and activity auditing.
+Technical and Design Requirements:
+Intuitive and responsive interface, optimized for desktop and mobile.
+Use Supabase for all backend operations: tables for users, images, generations, and shares.
+Ensure data privacy and security in line with basic standards (GDPR-like).
+Include initial dashboards with key metrics (daily generations, popular prompts, user engagement).
+The application must be efficient, with fast loading and real-time synchronization via Supabase Realtime.
+Generate the full base code, including frontend (using React), backend with Supabase, and any Google service integrations. Provide instructions for deployment and initial testing.
